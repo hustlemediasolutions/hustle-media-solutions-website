@@ -1,389 +1,326 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="HUSTLE MEDIA SOLUTIONS helps businesses grow with professional websites and WhatsApp automation in South Africa.">
-<title>HUSTLE MEDIA SOLUTIONS | Technology That Moves Business</title>
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HUSTLE MEDIA SOLUTIONS | Websites and WhatsApp Automation, South Africa</title>
+<meta name="description" content="HUSTLE MEDIA SOLUTIONS builds professional websites, WhatsApp automation and digital business solutions for South African businesses. Based in Newcastle, KwaZulu-Natal.">
+<meta name="theme-color" content="#080d18">
+<link rel="canonical" href="https://hustle-media-solutions-website.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:site_name" content="HUSTLE MEDIA SOLUTIONS">
+<meta property="og:title" content="Technology that moves business forward">
+<meta property="og:description" content="Professional websites, WhatsApp automation and digital business solutions for South African businesses.">
+<meta property="og:url" content="https://hustle-media-solutions-website.netlify.app/">
+<meta property="og:image" content="https://hustle-media-solutions-website.netlify.app/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/script.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "HUSTLE MEDIA SOLUTIONS",
+  "url": "https://hustle-media-solutions-website.netlify.app/",
+  "image": "https://hustle-media-solutions-website.netlify.app/assets/share.png",
+  "telephone": "+27680477987",
+  "email": "hustlemedia80@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Newcastle",
+    "addressRegion": "KwaZulu-Natal",
+    "addressCountry": "ZA"
+  },
+  "founder": { "@type": "Person", "name": "Mthobisi Khanyile", "jobTitle": "Founder & CEO" }
 }
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: Arial, sans-serif;
-  background: #080d18;
-  color: #fff;
-  line-height: 1.6;
-}
-
-header {
-  padding: 22px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #0b1220;
-  border-bottom: 1px solid #1c2c43;
-}
-
-.logo {
-  font-size: 20px;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.logo span { color: #278cff; }
-
-nav a {
-  color: #ddd;
-  text-decoration: none;
-  margin-left: 22px;
-  font-size: 14px;
-}
-
-.hero {
-  padding: 110px 8%;
-  text-align: center;
-  background: radial-gradient(circle at top, #15365e, #080d18 65%);
-}
-
-.tag {
-  color: #55aaff;
-  letter-spacing: 3px;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 7vw, 68px);
-  line-height: 1.1;
-  margin: 25px 0;
-}
-
-.hero h1 span { color: #328fff; }
-
-.hero p {
-  color: #b7c3d5;
-  max-width: 650px;
-  margin: 0 auto 30px;
-  font-size: 17px;
-}
-
-.btn {
-  display: inline-block;
-  background: #2588ff;
-  color: white;
-  padding: 14px 27px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: bold;
-  margin: 6px;
-  transition: .3s;
-}
-
-.btn:hover {
-  background: #0064d9;
-  transform: translateY(-3px);
-}
-
-.btn-outline {
-  background: transparent;
-  border: 1px solid #328fff;
-}
-
-section {
-  padding: 85px 8%;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 45px;
-}
-
-.section-title h2 {
-  font-size: 34px;
-  margin-bottom: 10px;
-}
-
-.section-title p { color: #9baabd; }
-
-.blue { color: #328fff; }
-
-.about {
-  text-align: center;
-  max-width: 850px;
-  margin: auto;
-}
-
-.about p {
-  color: #b7c3d5;
-  font-size: 17px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  background: #101c2e;
-  padding: 30px;
-  border: 1px solid #243852;
-  border-radius: 12px;
-  transition: .3s;
-}
-
-.card:hover {
-  transform: translateY(-6px);
-  border-color: #328fff;
-}
-
-.card h3 {
-  margin: 15px 0;
-  color: #55aaff;
-}
-
-.card p { color: #aab8cb; }
-
-.icon { font-size: 32px; }
-
-.price {
-  font-size: 30px;
-  font-weight: bold;
-  margin: 18px 0;
-}
-
-.price small {
-  font-size: 13px;
-  color: #aab8cb;
-  font-weight: normal;
-}
-
-.card ul {
-  list-style: none;
-  margin: 20px 0;
-  color: #c1ccda;
-}
-
-.card li { margin: 9px 0; }
-
-.featured {
-  border-color: #328fff;
-  background: #102746;
-}
-
-.contact {
-  text-align: center;
-  background: linear-gradient(135deg, #102746, #080d18);
-}
-
-.contact p {
-  color: #b7c3d5;
-  margin: 15px auto 25px;
-}
-
-footer {
-  text-align: center;
-  padding: 28px;
-  background: #050911;
-  color: #8796aa;
-  font-size: 13px;
-}
-
-@media(max-width:600px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  nav a {
-    margin: 0 7px;
-    font-size: 12px;
-  }
-
-  .hero { padding: 85px 6%; }
-  section { padding: 65px 6%; }
-}
-</style>
+</script>
 </head>
-
 <body>
 
-<header>
-  <div class="logo">HUSTLE <span>MEDIA SOLUTIONS</span></div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#pricing">Pricing</a>
-  </nav>
+<!-- Reusable icons -->
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 19L4 20z"/><path d="M8.8 10.4h6.4M8.8 13.6h4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="top">
+  <div class="wrap header-row">
+    <a class="logo" href="#home" aria-label="HUSTLE MEDIA SOLUTIONS, back to top">HUSTLE <span>MEDIA SOLUTIONS</span></a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why HUSTLE</a>
+      <a href="#founder">Founder</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn btn-small header-cta" href="https://wa.me/27680477987?text=Hi%20HUSTLE%2C%20I%27d%20like%20to%20find%20out%20more%20about%20your%20services." target="_blank" rel="noopener">WhatsApp us</a>
+
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="sr" data-menu-label>Open menu</span>
+      <i></i><i></i>
+    </button>
+  </div>
 </header>
 
-<main>
+<main id="main">
 
-<section class="hero" id="home">
-  <div class="tag">WELCOME TO HUSTLE MEDIA SOLUTIONS</div>
+<section class="hero" id="home" data-section>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Technology that <em>moves business forward.</em></h1>
+      <p class="lead">We build professional websites and WhatsApp automation for South African businesses, so customers can find you and get an answer when they do.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/27680477987?text=Hi%20HUSTLE%2C%20I%27d%20like%20to%20discuss%20a%20project%20for%20my%20business." target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Discuss your project</a>
+        <a class="btn btn-line" href="#pricing">See packages and prices</a>
+      </div>
+      <p class="hero-note">Based in Newcastle, KwaZulu-Natal. Websites from R1,200 once-off.</p>
+    </div>
 
-  <h1>
-    Technology That<br>
-    <span>Moves Business Forward.</span>
-  </h1>
-
-  <p>
-    We help businesses improve their operations,
-    strengthen their online presence and connect
-    with more customers through technology.
-  </p>
-
-  <a href="#services" class="btn">Explore Our Services</a>
-  <a href="#contact" class="btn btn-outline">Get In Touch</a>
-</section>
-
-<section id="about">
-  <div class="section-title">
-    <div class="tag">WHO WE ARE</div>
-    <h2>About <span class="blue">HUSTLE</span></h2>
-  </div>
-
-  <div class="about">
-    <p>
-      HUSTLE MEDIA SOLUTIONS is a technology-focused
-      digital solutions agency based in Newcastle,
-      South Africa.
-
-      Our mission is to make modern technology more
-      accessible to businesses of all sizes.
-
-      We believe businesses can operate smarter,
-      communicate better and create stronger
-      customer experiences through technology.
-    </p>
+    <figure class="demo">
+      <div class="phone">
+        <div class="phone-top">
+          <span class="avatar" aria-hidden="true"></span>
+          <p><strong>Your Business</strong><span>Automated replies on</span></p>
+        </div>
+        <div class="chat">
+          <p class="msg in" style="--n:0">Hi, are you open on Saturday?<time>19:42</time></p>
+          <p class="msg out" style="--n:1">Hello, and thanks for your message. Yes, we’re open on Saturday from 08:00 to 13:00.<br><br>Reply with a number:<br><b>1</b> Prices<br><b>2</b> Make a booking<br><b>3</b> Speak to a person<time>19:42</time></p>
+          <p class="msg in" style="--n:2">2<time>19:43</time></p>
+          <p class="msg out" style="--n:3">Great. What time suits you on Saturday?<time>19:43</time></p>
+        </div>
+      </div>
+      <figcaption>Example conversation. Your business is closed, and the customer still gets an answer.</figcaption>
+    </figure>
   </div>
 </section>
 
-<section id="services">
-  <div class="section-title">
-    <div class="tag">WHAT WE DO</div>
-    <h2>Our <span class="blue">Services</span></h2>
-    <p>Practical digital solutions for growing businesses.</p>
-  </div>
-
-  <div class="cards">
-
-    <div class="card">
-      <div class="icon">🌐</div>
-      <h3>Website Development</h3>
-      <p>
-        Professional websites that help businesses
-        establish their online presence and showcase
-        their products and services.
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="icon">🤖</div>
-      <h3>WhatsApp Automation</h3>
-      <p>
-        Smart WhatsApp solutions that help businesses
-        respond to customer enquiries and improve
-        communication.
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="icon">⚡</div>
-      <h3>Business Automation</h3>
-      <p>
-        Technology solutions designed to simplify
-        repetitive tasks and improve business workflows.
-      </p>
-    </div>
-
+<section class="about" id="about">
+  <div class="wrap about-grid" data-reveal>
+    <h2>Modern technology, within reach of businesses of all sizes.</h2>
+    <p>HUSTLE MEDIA SOLUTIONS is a digital solutions agency based in Newcastle, South Africa. We help businesses operate smarter, communicate better and give their customers a stronger experience.</p>
   </div>
 </section>
 
-<section id="pricing">
-  <div class="section-title">
-    <div class="tag">AFFORDABLE SOLUTIONS</div>
-    <h2>Our <span class="blue">Packages</span></h2>
-    <p>Professional digital solutions with transparent pricing.</p>
+<section class="section" id="services" data-section>
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <h2>What we build for you</h2>
+      <p>Start with one service, or combine them so your website and WhatsApp work together.</p>
+    </div>
+
+    <div class="services">
+      <article class="card svc svc-web" data-reveal>
+        <div class="svc-text">
+          <h3>Website development</h3>
+          <p>A professional website that shows people who you are, what you offer and how to reach you. It gives your business a proper home online, on any screen.</p>
+          <ul class="ticks">
+            <li><svg><use href="#i-check"/></svg>Designed for phones as well as desktops</li>
+            <li><svg><use href="#i-check"/></svg>Your products and services clearly presented</li>
+            <li><svg><use href="#i-check"/></svg>A contact section that leads to an enquiry</li>
+          </ul>
+          <a class="link" href="#pricing">View website packages <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="browser" aria-hidden="true">
+          <div class="browser-bar"><i></i><i></i><i></i><span>yourbusiness.co.za</span></div>
+          <div class="browser-page">
+            <div class="site-nav"><b>Your Business</b><span>Services</span><span>Prices</span><span>Contact</span></div>
+            <p class="site-title">Quality work, close to home.</p>
+            <span class="site-btn">Request a quote</span>
+            <div class="site-tiles"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card svc svc-wa" data-reveal>
+        <h3>WhatsApp automation</h3>
+        <p>Your customers already use WhatsApp. We set it up to answer common questions, share your business information and collect enquiries, even when you’re busy.</p>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>Automatic replies to common questions</li>
+          <li><svg><use href="#i-check"/></svg>Hours, services and prices on request</li>
+          <li><svg><use href="#i-check"/></svg>A clear route to a real person</li>
+        </ul>
+        <a class="link" href="#pricing">View automation packages <svg><use href="#i-arrow"/></svg></a>
+        <div class="asks" aria-hidden="true">
+          <span>What are your prices?</span>
+          <span>Where are you based?</span>
+          <span>Can I book for Friday?</span>
+        </div>
+      </article>
+
+      <article class="card svc svc-digital" data-reveal>
+        <div class="svc-text">
+          <h3>Digital business solutions</h3>
+          <p>Some jobs take up time every single day: sending the same information, copying details, chasing follow-ups. We look at how your business works and use technology to simplify the repetitive parts.</p>
+          <a class="link" href="https://wa.me/27680477987?text=Hi%20HUSTLE%2C%20I%27d%20like%20to%20simplify%20a%20process%20in%20my%20business." target="_blank" rel="noopener">Tell us what slows you down <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="flow">
+          <p class="flow-label">For example</p>
+          <ol>
+            <li>A customer sends an enquiry</li>
+            <li>Their details are captured</li>
+            <li>Your team knows to follow up</li>
+          </ol>
+        </div>
+      </article>
+    </div>
   </div>
-
-  <div class="cards">
-
-    <div class="card">
-      <h3>Starter Website</h3>
-      <div class="price">R1,200 <small>once-off</small></div>
-      <ul>
-        <li>✓ Professional website</li>
-        <li>✓ Mobile-friendly design</li>
-        <li>✓ Business information</li>
-        <li>✓ Contact section</li>
-        <li>✓ R300/month maintenance</li>
-      </ul>
-      <a href="#contact" class="btn">Get Started</a>
-    </div>
-
-    <div class="card">
-      <h3>WhatsApp Automation</h3>
-      <div class="price">R1,500 <small>once-off</small></div>
-      <ul>
-        <li>✓ Automated responses</li>
-        <li>✓ Customer enquiries</li>
-        <li>✓ Business information</li>
-        <li>✓ Basic automation setup</li>
-        <li>✓ R500/month maintenance</li>
-      </ul>
-      <a href="#contact" class="btn">Get Started</a>
-    </div>
-
-    <div class="card featured">
-      <h3>Complete Business Package</h3>
-      <div class="price">R2,500 <small>once-off</small></div>
-      <ul>
-        <li>✓ Professional website</li>
-        <li>✓ WhatsApp automation</li>
-        <li>✓ Integrated contact experience</li>
-        <li>✓ Business digital setup</li>
-        <li>✓ R650/month maintenance</li>
-      </ul>
-      <a href="#contact" class="btn">Get Started</a>
-    </div>
-
-  </div>
-
-  <p style="text-align:center;color:#9baabd;margin-top:25px;font-size:13px;">
-    Third-party platform, domain and usage fees, where applicable,
-    are quoted separately.
-  </p>
 </section>
 
-<section class="contact" id="contact">
-  <div class="tag">LET'S WORK TOGETHER</div>
-  <h2>Ready to Move Your Business Forward?</h2>
-  <p>
-    Let's explore how technology can help your business
-    work smarter and serve customers better.
-  </p>
-  <a href="https://wa.me/27XXXXXXXXX" class="btn">
-    Contact Us on WhatsApp
-  </a>
-  <p>Newcastle, KwaZulu-Natal, South Africa</p>
+<section class="section why" id="why" data-section>
+  <div class="wrap why-grid">
+    <div class="why-intro" data-reveal>
+      <h2>Why businesses choose to work with HUSTLE</h2>
+      <p>You should know what you’re paying for, who you’re dealing with and what happens after launch.</p>
+      <a class="btn btn-line" href="#contact">Talk to us</a>
+    </div>
+    <dl class="reasons">
+      <div data-reveal>
+        <dt>Prices you can see upfront</dt>
+        <dd>Every package lists its once-off cost and its monthly maintenance. If your project needs third-party services, those costs are quoted separately.</dd>
+      </div>
+      <div data-reveal>
+        <dt>Website and WhatsApp from one team</dt>
+        <dd>One agency handles both, so a visitor on your website can move straight into a WhatsApp conversation.</dd>
+      </div>
+      <div data-reveal>
+        <dt>Support after launch</dt>
+        <dd>Each package comes with monthly maintenance, so you’re not left to look after the technology alone.</dd>
+      </div>
+      <div data-reveal>
+        <dt>Practical before technical</dt>
+        <dd>We start with what your business needs to do better, explain it in plain language, then choose the technology.</dd>
+      </div>
+      <div data-reveal>
+        <dt>Proudly South African</dt>
+        <dd>We’re based in Newcastle, KwaZulu-Natal, and build for the way South African customers get in touch.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="section founder" id="founder" data-section>
+  <div class="wrap founder-grid" data-reveal>
+    <!-- To use a photo, replace the <span> below with: <img src="/assets/founder.jpg" alt="Mthobisi Khanyile"> -->
+    <div class="portrait"><span aria-hidden="true">MK</span></div>
+    <div class="founder-text">
+      <h2>Mthobisi Khanyile</h2>
+      <p class="role">Founder &amp; CEO</p>
+      <p class="big">Mthobisi founded HUSTLE MEDIA SOLUTIONS with a vision to help businesses grow through accessible, professional technology solutions.</p>
+      <p>He believes that technology should make business easier, improve customer experiences and create opportunities for businesses of all sizes.</p>
+      <a class="btn" href="https://wa.me/27680477987?text=Hi%20Mthobisi%2C%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Message Mthobisi</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing" data-section>
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <h2>Clear packages, clear prices</h2>
+      <p>A once-off cost to build it, and a monthly fee to maintain it.</p>
+    </div>
+
+    <div class="plans">
+      <article class="card plan" data-reveal>
+        <h3>Starter Website</h3>
+        <p class="plan-for">For businesses that need a professional presence online.</p>
+        <p class="price"><strong>R1,200</strong> once-off</p>
+        <p class="monthly">+ R300/month maintenance</p>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>Professional website</li>
+          <li><svg><use href="#i-check"/></svg>Mobile-friendly design</li>
+          <li><svg><use href="#i-check"/></svg>Business information</li>
+          <li><svg><use href="#i-check"/></svg>Contact section</li>
+        </ul>
+        <a class="btn btn-line" href="https://wa.me/27680477987?text=Hi%20HUSTLE%2C%20I%27m%20interested%20in%20the%20Starter%20Website%20package%20%28R1%2C200%20once-off%20%2B%20R300%2Fmonth%29." target="_blank" rel="noopener">Get a Starter Website</a>
+      </article>
+
+      <article class="card plan plan-main" data-reveal>
+        <h3>Website + WhatsApp Automation</h3>
+        <p class="plan-for">For businesses that want to be found and to respond, in one setup.</p>
+        <p class="price"><strong>R2,500</strong> once-off</p>
+        <p class="monthly">+ R650/month maintenance</p>
+        <p class="saving">Saves R200 once-off and R150 every month compared with buying both separately.</p>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>Professional website</li>
+          <li><svg><use href="#i-check"/></svg>WhatsApp automation</li>
+          <li><svg><use href="#i-check"/></svg>Website and WhatsApp connected</li>
+          <li><svg><use href="#i-check"/></svg>Business digital setup</li>
+        </ul>
+        <a class="btn btn-white" href="https://wa.me/27680477987?text=Hi%20HUSTLE%2C%20I%27m%20interested%20in%20the%20Website%20%2B%20WhatsApp%20Automation%20package%20%28R2%2C500%20once-off%20%2B%20R650%2Fmonth%29." target="_blank" rel="noopener">Get both together</a>
+      </article>
+
+      <article class="card plan" data-reveal>
+        <h3>Basic WhatsApp Automation</h3>
+        <p class="plan-for">For businesses that answer the same questions every day.</p>
+        <p class="price"><strong>R1,500</strong> once-off</p>
+        <p class="monthly">+ R500/month maintenance</p>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>Automated responses</li>
+          <li><svg><use href="#i-check"/></svg>Customer enquiries</li>
+          <li><svg><use href="#i-check"/></svg>Business information</li>
+          <li><svg><use href="#i-check"/></svg>Basic automation setup</li>
+        </ul>
+        <a class="btn btn-line" href="https://wa.me/27680477987?text=Hi%20HUSTLE%2C%20I%27m%20interested%20in%20the%20Basic%20WhatsApp%20Automation%20package%20%28R1%2C500%20once-off%20%2B%20R500%2Fmonth%29." target="_blank" rel="noopener">Get WhatsApp Automation</a>
+      </article>
+    </div>
+
+    <p class="fine">Third-party platform, domain and usage fees, where applicable, are quoted separately. Need something different? <a href="#contact">Ask us for a quote</a>.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact" data-section>
+  <div class="wrap contact-grid">
+    <div data-reveal>
+      <h2>Ready to move your business forward?</h2>
+      <p>Tell us what your business does and what you’d like to improve. A short message is enough to start.</p>
+      <p class="place">Newcastle, KwaZulu-Natal, South Africa</p>
+    </div>
+    <div class="channels" data-reveal>
+      <a class="channel" href="https://wa.me/27680477987?text=Hi%20HUSTLE%2C%20I%27d%20like%20to%20discuss%20a%20project%20for%20my%20business." target="_blank" rel="noopener">
+        <svg><use href="#i-chat"/></svg>
+        <span><b>Chat on WhatsApp</b>+27 68 047 7987</span>
+        <svg class="go"><use href="#i-arrow"/></svg>
+      </a>
+      <a class="channel" href="mailto:hustlemedia80@gmail.com?subject=Website%20enquiry">
+        <svg><use href="#i-mail"/></svg>
+        <span><b>Send an email</b>hustlemedia80@gmail.com</span>
+        <svg class="go"><use href="#i-arrow"/></svg>
+      </a>
+      <button class="copy" type="button" data-copy="hustlemedia80@gmail.com" hidden>Copy email address</button>
+      <span class="sr" role="status" data-copy-status></span>
+    </div>
+  </div>
 </section>
 
 </main>
 
-<footer>
-  <p>HUSTLE MEDIA SOLUTIONS</p>
-  <p>Technology That Moves Business Forward.</p>
-  <p>© 2026 HUSTLE MEDIA SOLUTIONS. All rights reserved.</p>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="#home">HUSTLE <span>MEDIA SOLUTIONS</span></a>
+      <p>Technology that moves business forward.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why HUSTLE</a>
+      <a href="#founder">Founder</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="legal">© 2026 HUSTLE MEDIA SOLUTIONS. All rights reserved.</p>
+  </div>
 </footer>
 
 </body>
